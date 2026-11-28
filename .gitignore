@@ -1,0 +1,25 @@
+# 大型資料與模型檔（GitHub 單檔上限 100 MB，且資料集不應重新散佈）
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.zip
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系統與編輯器
+.DS_Store
+Thumbs.db
+.vscode/
+
+# 機密資訊
+.env
+kaggle.json
