@@ -97,7 +97,7 @@
 
 ### Test set AUROC
 
-Test set 共 25,596 張影像。95% 信賴區間以病人層級 bootstrap（B = 500）估計。
+Test set 共 25,596 張影像。95% 信賴區間以 Patient-level Cluster Bootstrap（B = 500）估計。
 
 | 疾病 | 陽性數 | ResNet-50 | ViT-B/16 | 差距（ViT − ResNet）[95% CI] |
 |---|---|---|---|---|
